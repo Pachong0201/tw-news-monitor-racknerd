@@ -1,0 +1,547 @@
+sources:
+- category: politics
+  collector: rss
+  id: cna_politics
+  name: 中央社
+  type: rss
+  url: https://feeds.feedburner.com/rsscna/politics
+- category: economy
+  collector: rss
+  id: cna_finance
+  name: 中央社
+  type: rss
+  url: https://feeds.feedburner.com/rsscna/finance
+- category: international
+  collector: rss
+  id: cna_international
+  name: 中央社
+  type: rss
+  url: https://feeds.feedburner.com/rsscna/intworld
+- category: politics
+  collector: udn
+  id: udn_politics
+  name: 聯合新聞網
+  type: udn
+  url: https://udn.com/news/cate/2/6638
+- category: economy
+  collector: udn
+  id: udn_economy
+  name: 聯合新聞網
+  type: udn
+  url: https://udn.com/news/cate/2/6644
+- category: international
+  collector: udn
+  id: udn_international
+  name: 聯合新聞網
+  type: udn
+  url: https://udn.com/news/cate/2/7225
+- category: politics
+  collector: ebc
+  id: ebc_politics
+  name: 東森新聞
+  type: ebc
+  url: https://news.ebc.net.tw/news/politics
+- category: economy
+  collector: ebc
+  id: ebc_economy
+  name: 東森新聞
+  type: ebc
+  url: https://news.ebc.net.tw/news/business
+- category: international
+  collector: ebc
+  id: ebc_international
+  name: 東森新聞
+  type: ebc
+  url: https://news.ebc.net.tw/news/world
+- category: politics
+  enabled: true
+  id: president_press
+  name: 總統府
+  type: president_json
+  url: https://www.president.gov.tw/Handler/GetNews.ashx
+- category: politics
+  # fallback only: stable CNA RSS entries above are the production path.
+  enabled: false
+  id: cna_web_politics
+  name: 中央社
+  type: cna_list_html
+  url: https://www.cna.com.tw/list/aipl.aspx
+- category: economy
+  # fallback only: stable CNA RSS entries above are the production path.
+  enabled: false
+  id: cna_web_economy
+  name: 中央社
+  type: cna_list_html
+  url: https://www.cna.com.tw/list/aie.aspx
+- category: international
+  # fallback only: stable CNA RSS entries above are the production path.
+  enabled: false
+  id: cna_web_international
+  name: 中央社
+  type: cna_list_html
+  url: https://www.cna.com.tw/list/aopl.aspx
+- category: politics
+  enabled: true
+  id: ltn_politics
+  name: 自由時報
+  type: ltn_rss
+  url: https://news.ltn.com.tw/rss/politics.xml
+- category: economy
+  enabled: true
+  id: ltn_economy
+  name: 自由時報
+  type: ltn_rss
+  url: https://news.ltn.com.tw/rss/business.xml
+- category: international
+  enabled: true
+  id: ltn_international
+  name: 自由時報
+  type: ltn_rss
+  url: https://news.ltn.com.tw/rss/world.xml
+- category: military
+  enabled: true
+  id: ltn_defense
+  name: 自由时报·军武
+  source_kind: commercial_media
+  type: ltn_military
+  topic: military
+  military_source_type: commercial_military
+  url: https://def.ltn.com.tw/breakingnewslist
+- category: military
+  enabled: true
+  id: udn_military
+  name: 联合新闻网·军事
+  source_kind: commercial_media
+  type: udn
+  topic: military
+  military_source_type: commercial_military
+  url: https://udn.com/news/cate/2/6638sub_122173
+- category: military
+  enabled: true
+  id: nownews_military
+  name: NOWnews·军武战情
+  source_kind: commercial_media
+  type: nownews_military
+  topic: military
+  military_source_type: commercial_military
+  max_pages: 3
+  stop_after_hours: 72
+  url: https://www.nownews.com/cat/news-summary/military/
+- category: military
+  enabled: true
+  id: ydn_defense_focus
+  name: 青年日报·国防焦点
+  official: true
+  source_kind: official_military
+  type: rss
+  topic: military
+  military_source_type: official_military
+  url: https://www.ydn.com.tw/tw/Home/RSS.aspx?CID=9
+- category: military
+  enabled: true
+  id: ydn_weapons_tour
+  name: 青年日报·武备巡礼
+  official: true
+  source_kind: official_military
+  type: rss
+  topic: military
+  military_source_type: official_military
+  url: https://www.ydn.com.tw/tw/Home/RSS.aspx?CID=11
+- category: military
+  enabled: true
+  id: ydn_military_world
+  name: 青年日报·军视界
+  official: true
+  source_kind: official_military
+  type: rss
+  topic: military
+  military_source_type: official_military
+  url: https://www.ydn.com.tw/tw/Home/RSS.aspx?CID=26
+- category: military
+  enabled: true
+  id: mna_military
+  name: 国防部军事新闻通讯社
+  official: true
+  source_kind: official_military
+  type: mna_military
+  topic: military
+  military_source_type: official_military
+  url: https://mna.mnd.gov.tw/news/overview/
+- category: politics
+  enabled: true
+  id: newtalk_politics
+  name: Newtalk新聞
+  type: newtalk_rss
+  url: https://newtalk.tw/rss/category/2
+- category: economy
+  enabled: true
+  id: newtalk_economy
+  name: Newtalk新聞
+  type: newtalk_rss
+  url: https://newtalk.tw/rss/category/3
+- category: international
+  enabled: true
+  id: newtalk_international
+  name: Newtalk新聞
+  type: newtalk_rss
+  url: https://newtalk.tw/rss/category/1
+- category: politics
+  enabled: true
+  id: storm_politics
+  name: 風傳媒
+  type: rss
+  url: https://www.storm.mg/api/getRss/channel_id/7?path=https%3A%2F%2Fwww.storm.mg%2Farticle
+- category: international
+  enabled: true
+  id: storm_international
+  name: 風傳媒
+  type: rss
+  url: https://www.storm.mg/api/getRss/channel_id/10?path=https%3A%2F%2Fwww.storm.mg%2Farticle
+- category: politics
+  enabled: true
+  id: ey_cabinet_news
+  name: 行政院
+  type: rss
+  url: https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3
+- category: politics
+  enabled: true
+  id: ey_ministry_news
+  name: 行政院
+  type: rss
+  url: https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=4
+# 西藏之聲（Voice of Tibet，印度達蘭薩拉）中文新聞
+# 注意：cn.vot.org 在當前監測環境持續返回 HTTP 429，RSS 地址尚未完成
+# 生產網絡驗證；本來源不設固定 category，文章按內容進入既有欄目。
+# Disabled until the persistent HTTP 429 condition is revalidated.
+- enabled: false
+  id: voice_of_tibet_cn
+  name: 西藏之声
+  type: rss
+  url: https://cn.vot.org/feed/
+# 联合早报（新加坡）国际频道：官网无公开 RSS，列表页也不含发布时间；
+# 使用官方 Google News Sitemap（googlenews.xml），path_prefix 限定栏目。
+- category: international
+  enabled: true
+  id: zaobao_international
+  name: 联合早报·国际
+  path_prefix: /news/world/
+  type: zaobao
+  url: https://www.zaobao.com.sg/googlenews.xml
+# ══════════════════════════════════════════════════════════════════
+# 国际媒体免费监测层 Phase I（2026-08-13 调研结论，详见
+# docs/international_sources_research.md）
+# 三类 collector（reuters / ft_alphaville / wsj_rss）已于 Phase I 实现并
+# 注册 COLLECTOR_MAP；wsj_rss 停用（enabled: false）但类完整可用。
+# ══════════════════════════════════════════════════════════════════
+# Reuters：官方 RSS 已停用（arc/outboundfeeds 各 rss 端点 404）；
+# 使用官方 Google News sitemap（news-sitemap-index / news-sitemap 分页）。
+# 栏目可由 URL path 派生（/world/ /business/ /markets/ /technology/ 等）。
+- access_level: metadata_only
+  category: international
+  enabled: false
+  id: reuters_international
+  language: en
+  name: Reuters
+  type: reuters
+  url: https://www.reuters.com/arc/outboundfeeds/news-sitemap-index/?outputType=xml
+# Financial Times：FT Alphaville 官方 RSS，RSS 2.0，
+# 提供 title / description(简短摘要) / link / pubDate / guid，无全文。
+- access_level: public
+  category: international
+  enabled: false
+  id: ft_alphaville
+  language: en
+  name: Financial Times
+  section: alphaville
+  type: ft_alphaville
+  url: https://www.ft.com/alphaville?format=rss
+# WSJ：只接收操作员授权邮箱中、InternationalNews label 下的官方 Newsletter。
+# 当前 disabled；没有真实 OAuth/Newsletter 验收时不得打开。
+- access_level: newsletter
+  article_allowlist:
+  - wsj.com
+  category: international
+  enabled: false
+  id: wsj_newsletter
+  language: en
+  mailbox_label: InternationalNews
+  mailbox_since: 1d
+  name: Wall Street Journal
+  sender_allowlist:
+  - wsj.com
+  - dowjones.com
+  type: wsj_newsletter
+  url: https://www.wsj.com/newsletters
+# Bloomberg：同样仅走只读邮箱 adapter；普通网页/robots 受限入口不作为 collector。
+- access_level: newsletter
+  article_allowlist:
+  - bloomberg.com
+  category: international
+  enabled: false
+  id: bloomberg_newsletter
+  language: en
+  mailbox_label: InternationalNews
+  mailbox_since: 1d
+  name: Bloomberg
+  sender_allowlist:
+  - bloomberg.com
+  - bloombergmedia.com
+  type: bloomberg_newsletter
+  url: https://www.bloomberg.com/account/newsletters
+# Wall Street Journal：官方 Dow Jones RSS 技术上可访问但已冻结
+# （lastBuildDate≈2025-01-27）且条目均标 PAID（AccessClassName）→ 判定
+# 不可靠，Phase I 停用（enabled: false），仅保留条目与 collector/adapter 占位。
+- access_level: metadata_only
+  category: international
+  enabled: false
+  id: wsj_international
+  language: en
+  name: Wall Street Journal
+  section: world
+  type: wsj_rss
+  url: https://feeds.a.dj.com/rss/RSSWorldNews.xml
+
+# --- Published opinion polls (category: poll) -------------------------
+# Google News RSS query feeds; publisher becomes source_name. Relevance is
+# gated centrally by config/special_topics.yaml (stored-but-not-delivered).
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_tpof
+  name: 台灣民意基金會
+  query: 台灣民意基金會 民調
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3%E6%B0%91%E6%84%8F%E5%9F%BA%E9%87%91%E6%9C%83%20%E6%B0%91%E8%AA%BF%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_my_formosa
+  name: 美麗島電子報
+  query: 美麗島電子報 國政民調
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E7%BE%8E%E9%BA%97%E5%B3%B6%E9%9B%BB%E5%AD%90%E5%A0%B1%20%E5%9C%8B%E6%94%BF%E6%B0%91%E8%AA%BF%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_tvbs
+  name: TVBS民調中心
+  query: TVBS 民調
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=TVBS%20%E6%B0%91%E8%AA%BF%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_tisr
+  name: 台灣指標民調
+  query: 台灣指標民調
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3%E6%8C%87%E6%A8%99%E6%B0%91%E8%AA%BF%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_gvm
+  name: 遠見民調中心
+  query: 遠見 民調
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E9%81%A0%E8%A6%8B%20%E6%B0%91%E8%AA%BF%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_udn
+  name: 聯合報民調中心
+  query: 聯合報 民調
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E8%81%AF%E5%90%88%E5%A0%B1%20%E6%B0%91%E8%AA%BF%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_election
+  name: 選舉民調
+  query: 市長 民調 支持度
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%B8%82%E9%95%B7%20%E6%B0%91%E8%AA%BF%20%E6%94%AF%E6%8C%81%E5%BA%A6%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: poll
+  collector: google_news_rss
+  enabled: true
+  id: poll_latest
+  name: 最新民調
+  query: 最新民調 滿意度
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E6%9C%80%E6%96%B0%E6%B0%91%E8%AA%BF%20%E6%BB%BF%E6%84%8F%E5%BA%A6%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+
+# --- Underground betting developments (category: betting) -------------
+- category: betting
+  collector: google_news_rss
+  enabled: true
+  id: betting_underground
+  name: 地下賭盤
+  query: 地下賭盤
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%9C%B0%E4%B8%8B%E8%B3%AD%E7%9B%A4%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: betting
+  collector: google_news_rss
+  enabled: true
+  id: betting_election
+  name: 選舉賭盤
+  query: 選舉 賭盤
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E9%81%B8%E8%88%89%20%E8%B3%AD%E7%9B%A4%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: betting
+  collector: google_news_rss
+  enabled: true
+  id: betting_crackdown
+  name: 簽賭查緝
+  query: 簽賭 查獲
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E7%B0%BD%E8%B3%AD%20%E6%9F%A5%E7%8D%B2%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: betting
+  collector: google_news_rss
+  enabled: true
+  id: betting_online
+  name: 線上博弈查緝
+  query: 博弈網站 警方
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%8D%9A%E5%BC%88%E7%B6%B2%E7%AB%99%20%E8%AD%A6%E6%96%B9%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+
+# --- Program 4 pilot official-adjacent sources (category: military) ----
+# Coast Guard Administration and Japan Joint Staff developments via Google
+# News RSS (news reports of their releases). Enabled after the 2026-11-14
+# server check found them on-topic.
+- category: military
+  collector: google_news_rss
+  enabled: true
+  id: cga_china_coast_guard
+  name: 海巡署·中國海警動態
+  query: 海巡署 中國海警
+  source_kind: commercial_media
+  type: google_news_rss
+  topic: military
+  military_source_type: commercial_military
+  url: 'https://news.google.com/rss/search?q=%E6%B5%B7%E5%B7%A1%E7%BD%B2%20%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A6%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: military
+  collector: google_news_rss
+  enabled: true
+  id: cga_kinmen_waters
+  name: 海巡署·金門限制水域
+  query: 海巡署 金門 限制水域
+  source_kind: commercial_media
+  type: google_news_rss
+  topic: military
+  military_source_type: commercial_military
+  url: 'https://news.google.com/rss/search?q=%E6%B5%B7%E5%B7%A1%E7%BD%B2%20%E9%87%91%E9%96%80%20%E9%99%90%E5%88%B6%E6%B0%B4%E5%9F%9F%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: military
+  collector: google_news_rss
+  enabled: true
+  id: jp_joint_staff
+  name: 日本統合幕僚監部·共軍動態
+  query: 統合幕僚監部 中國
+  source_kind: commercial_media
+  type: google_news_rss
+  topic: military
+  military_source_type: commercial_military
+  url: 'https://news.google.com/rss/search?q=%E7%B5%B1%E5%90%88%E5%B9%95%E5%83%9A%E7%9B%A3%E9%83%A8%20%E4%B8%AD%E5%9C%8B%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: military
+  collector: google_news_rss
+  enabled: true
+  id: jp_mod_pla_vessels
+  name: 日本防衛省·共艦通過
+  query: 日本防衛省 中國軍艦
+  source_kind: commercial_media
+  type: google_news_rss
+  topic: military
+  military_source_type: commercial_military
+  url: 'https://news.google.com/rss/search?q=%E6%97%A5%E6%9C%AC%E9%98%B2%E8%A1%9B%E7%9C%81%20%E4%B8%AD%E5%9C%8B%E8%BB%8D%E8%89%A6%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+
+# --- Research programs P1/P2/P3/P5/P6 (Google News RSS) --------------
+# research_only: stored and used by the programs, never put in the news digest.
+# Enabled after the 2026-11-14 server check; prog_p2_transit_visits stays off (too few items).
+- category: international
+  collector: google_news_rss
+  enabled: true
+  id: prog_p1_us_china_taiwan
+  research_only: true
+  name: 美中台關係動態
+  query: 美中 台灣 白宮
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E7%BE%8E%E4%B8%AD%20%E5%8F%B0%E7%81%A3%20%E7%99%BD%E5%AE%AE%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: international
+  collector: google_news_rss
+  enabled: true
+  id: prog_p1_congress_taiwan
+  research_only: true
+  name: 美國國會涉台法案
+  query: 美國國會 台灣 法案
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%20%E5%8F%B0%E7%81%A3%20%E6%B3%95%E6%A1%88%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: politics
+  collector: google_news_rss
+  enabled: true
+  id: prog_p2_mofa
+  research_only: true
+  name: 外交部動態
+  query: 外交部 友邦
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%A4%96%E4%BA%A4%E9%83%A8%20%E5%8F%8B%E9%82%A6%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: politics
+  collector: google_news_rss
+  enabled: false
+  id: prog_p2_transit_visits
+  research_only: true
+  name: 出訪與過境
+  query: 總統 出訪 過境
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E7%B8%BD%E7%B5%B1%20%E5%87%BA%E8%A8%AA%20%E9%81%8E%E5%A2%83%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: international
+  collector: google_news_rss
+  enabled: true
+  id: prog_p3_arms_sales
+  research_only: true
+  name: 對台軍售與交付
+  query: 對台軍售 交付
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%B0%8D%E5%8F%B0%E8%BB%8D%E5%94%AE%20%E4%BA%A4%E4%BB%98%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: international
+  collector: google_news_rss
+  enabled: true
+  id: prog_p3_allies
+  research_only: true
+  name: 盟國涉台防衛態勢
+  query: 日本 菲律賓 台海 防衛
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E6%97%A5%E6%9C%AC%20%E8%8F%B2%E5%BE%8B%E8%B3%93%20%E5%8F%B0%E6%B5%B7%20%E9%98%B2%E8%A1%9B%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: economy
+  collector: google_news_rss
+  enabled: true
+  id: prog_p5_semiconductor
+  research_only: true
+  name: 半導體外交
+  query: 台積電 美國 投資 政府
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%20%E7%BE%8E%E5%9C%8B%20%E6%8A%95%E8%B3%87%20%E6%94%BF%E5%BA%9C%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: economy
+  collector: google_news_rss
+  enabled: true
+  id: prog_p5_export_controls
+  research_only: true
+  name: 出口管制與關稅
+  query: 出口管制 台灣 半導體
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%20%E5%8F%B0%E7%81%A3%20%E5%8D%8A%E5%B0%8E%E9%AB%94%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: politics
+  collector: google_news_rss
+  enabled: true
+  id: prog_p6_legislature
+  research_only: true
+  name: 立法院表決與黨團
+  query: 立法院 表決 黨團
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E7%AB%8B%E6%B3%95%E9%99%A2%20%E8%A1%A8%E6%B1%BA%20%E9%BB%A8%E5%9C%98%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
+- category: politics
+  collector: google_news_rss
+  enabled: true
+  id: prog_p6_party_affairs
+  research_only: true
+  name: 政黨人事與提名
+  query: 黨主席 提名 民進黨 國民黨
+  type: google_news_rss
+  url: 'https://news.google.com/rss/search?q=%E9%BB%A8%E4%B8%BB%E5%B8%AD%20%E6%8F%90%E5%90%8D%20%E6%B0%91%E9%80%B2%E9%BB%A8%20%E5%9C%8B%E6%B0%91%E9%BB%A8%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
